@@ -1,0 +1,12 @@
+{
+  "name": "pegasus-flight-search",
+  "version": "1.0.0",
+  "description": "Automated flight search on Pegasus Airlines via Playwright",
+  "type": "module",
+  "scripts": {
+    "search": "node pegasus-search.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
